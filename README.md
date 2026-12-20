@@ -55,7 +55,7 @@ A research framework connecting Viktor Schauberger's vortex mathematical-physics
 
 ## 📬 Contact
 
-- **WeChat**: henrycaihao
+- **微信号 / WeChat**：henrycaihao
 - **GitHub**: [@awakeninglanxin](https://github.com/awakeninglanxin/-)
 
 ---
